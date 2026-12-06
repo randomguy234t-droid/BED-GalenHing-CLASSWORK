@@ -9,6 +9,7 @@ const dbConfig = require('./dbConfig');
 const bookCopyController = require('./controllers/bookCopyController');
 const bookController = require('./controllers/bookController');
 const authorController = require('./controllers/authorController');
+app.post('/books/:isbn/copies', bookCopyController.createCopy);
 
 app.get('/', (req, res) => {
   res.send('Welcome to the Book Category API');
